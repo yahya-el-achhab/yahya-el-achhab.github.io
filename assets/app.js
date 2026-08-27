@@ -247,7 +247,7 @@ const projectsData = {
     technologies: ["Modbus", "KNX", "Capteurs/Actionneurs", "Supervision / IHM"],
     resultat: "Maquette opérationnelle de bout en bout : la supervision centralise l'état de tous les équipements, l'IHM permet leur pilotage intuitif, et les scénarios d'automatisation (présence, horaires, optimisation énergétique) fonctionnent de manière fiable. Une documentation technique complète accompagne le système.",
     ressenti: "Projet particulièrement enrichissant qui m'a fait découvrir les enjeux de la domotique industrielle et de la performance énergétique des bâtiments. Mettre en œuvre concrètement les protocoles de communication et faire dialoguer des équipements hétérogènes m'a donné une vision globale des solutions GTB modernes.",
-    autoEvaluation: 78,
+    autoEvaluation: 92,
     competence: "Intégrer Niveau 2"
   },
   projet2: {
@@ -259,7 +259,7 @@ const projectsData = {
     technologies: ["Python", "SDR (RTL-SDR)", "Traitement du signal", "Protocole Mode S / ADS-B"],
     resultat: "Chaîne de réception complète et fonctionnelle : les trames sont captées, validées par contrôle CRC puis décodées. Les avions survolant la région s'affichent en direct avec leur immatriculation, altitude et vitesse. Un rapport détaillant le protocole et les taux d'erreur a été produit.",
     ressenti: "Projet passionnant qui relève à la fois du traitement du signal et de l'informatique. Capter de vraies données émises par des avions en vol rend le travail très concret, et la partie vérification d'intégrité m'a fait prendre conscience de l'importance de fiabiliser une donnée avant de l'exploiter.",
-    autoEvaluation: 75,
+    autoEvaluation: 89,
     competence: "Vérifier Niveau 3"
   },
   projet3: {
@@ -271,7 +271,7 @@ const projectsData = {
     technologies: ["KiCAD", "C/C++", "PWM / Hacheur", "Électronique de puissance", "Interface web"],
     resultat: "Variateur opérationnel avec une régulation de vitesse stable sur toute la plage de fonctionnement. Le pilotage à distance répond en temps réel et le dossier de conception justifie l'ensemble des choix (topologie du hacheur, fréquence de découpage, stratégie de régulation).",
     ressenti: "C'est le projet le plus complet que j'ai mené : il fallait maîtriser à la fois l'électronique de puissance, la programmation embarquée et la communication. Devoir justifier chaque choix technique m'a fait progresser dans ma démarche d'ingénierie.",
-    autoEvaluation: 80,
+    autoEvaluation: 93,
     competence: "Concevoir Niveau 3"
   },
   projet4: {
@@ -283,7 +283,7 @@ const projectsData = {
     technologies: ["Électronique de puissance", "Oscilloscope", "Multimètre", "Habilitation électrique", "Documentation technique"],
     resultat: "Équipement mis en service et pleinement opérationnel : toutes les mesures relevées sont conformes aux spécifications du constructeur. Les procédures de tests et le plan de maintenance rédigés permettent à un tiers de reprendre l'exploitation de l'équipement.",
     ressenti: "Une vraie expérience de terrain proche des conditions industrielles. La mise en service exige de la méthode : on ne branche rien au hasard, chaque étape est vérifiée et tracée. Mon habilitation électrique BR a pris tout son sens sur ce projet.",
-    autoEvaluation: 72,
+    autoEvaluation: 87,
     competence: "Intégrer Niveau 1 / Maintenir Niveau 2"
   },
   projet5: {
@@ -295,7 +295,7 @@ const projectsData = {
     technologies: ["Arduino", "C/C++", "Capteurs ultrasons HC-SR04", "Pont en H / Moteurs CC", "Servomoteur"],
     resultat: "Robot opérationnel dans ses deux modes : en manuel, le pilotage répond avec précision ; en automatique, il détecte les obstacles de manière fiable, choisit la direction dégagée et poursuit sa route. Le comportement est reproductible d'un essai à l'autre, ce qui a été démontré lors des soutenances. Point d'orgue du projet : lors d'une course inter-élèves opposant tous les robots de la promotion, le mien a terminé à la 2ᵉ place. 🏆",
     ressenti: "Voir le robot se débrouiller seul dans un parcours qu'il ne connaît pas est extrêmement gratifiant. Ce projet m'a fait comprendre la difficulté de passer d'un algorithme qui marche « sur le papier » à un système fiable dans le monde réel, avec des capteurs bruités et des moteurs imprécis. Décrocher la 2ᵉ place de la course inter-élèves a été une belle récompense pour tout le travail de fiabilisation accompli.",
-    autoEvaluation: 74,
+    autoEvaluation: 90,
     competence: "Concevoir Niveau 2"
   },
   projet6: {
@@ -307,7 +307,7 @@ const projectsData = {
     technologies: ["Automate Unistream", "UniLogic", "Ladder", "Câblage industriel", "IHM"],
     resultat: "Maquette intégralement opérationnelle : tous les scénarios domotiques ont été validés par une campagne de tests fonctionnels documentée. L'interface de l'automate permet de piloter l'ensemble des équipements de la maquette.",
     ressenti: "Ma première rencontre avec les automates industriels, et une vraie révélation : c'est ce projet qui m'a donné envie de m'orienter vers l'automatisme. Passer du schéma électrique au système qui fonctionne réellement est très formateur.",
-    autoEvaluation: 68,
+    autoEvaluation: 86,
     competence: "Vérifier Niveau 1 / Maintenir Niveau 1 / Intégrer Niveau 1"
   },
   projet7: {
@@ -319,7 +319,7 @@ const projectsData = {
     technologies: ["Arduino", "C/C++", "Capteur PIR", "Photorésistance (LDR)", "LED / PWM"],
     resultat: "Prototype fonctionnel validé : l'éclairage se déclenche à la détection de présence et sa gradation suit fidèlement la luminosité ambiante. La démarche complète (schéma, code, essais) a été documentée dans le dossier de projet.",
     ressenti: "Mon tout premier projet en GEII, celui qui m'a appris la démarche complète : partir d'un besoin, imaginer une solution, la câbler, la programmer et la tester. Une base essentielle sur laquelle je m'appuie encore aujourd'hui.",
-    autoEvaluation: 65,
+    autoEvaluation: 86,
     competence: "Concevoir Niveau 1"
   }
 };
