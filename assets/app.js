@@ -707,6 +707,18 @@ if (backToTop) {
 }
 
 // ========================================
+// BARRE DE PROGRESSION DE LECTURE (premium)
+// ========================================
+const scrollProgress = document.createElement('div');
+scrollProgress.className = 'scroll-progress';
+document.body.appendChild(scrollProgress);
+window.addEventListener('scroll', () => {
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+  scrollProgress.style.width = pct + '%';
+}, { passive: true });
+
+// ========================================
 // FORMULAIRE DE CONTACT
 // Renseignez FORMSPREE_ID (ex: 'xqkrgeyz') après création
 // d'un formulaire gratuit sur https://formspree.io
