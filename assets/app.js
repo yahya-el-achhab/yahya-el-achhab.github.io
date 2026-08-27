@@ -664,18 +664,92 @@ document.addEventListener('keydown', (e) => {
 });
 
 // ========================================
-// FORMULAIRE DE CONTACT (envoi via mailto)
+// COMPTEURS ANIMÉS (hero stats)
 // ========================================
+const statNumbers = document.querySelectorAll('.stat-number[data-count]');
+if (statNumbers.length) {
+  const animateCount = (el) => {
+    const target = parseInt(el.dataset.count, 10);
+    const suffix = el.dataset.suffix || '';
+    const duration = 1200;
+    const start = performance.now();
+    const tick = (now) => {
+      const progress = Math.min((now - start) / duration, 1);
+      // easing easeOutCubic
+      const eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = Math.round(eased * target) + suffix;
+      if (progress < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+  const statsObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        animateCount(entry.target);
+        statsObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  statNumbers.forEach((el) => statsObserver.observe(el));
+}
+
+// ========================================
+// BOUTON RETOUR EN HAUT
+// ========================================
+const backToTop = document.getElementById('backToTop');
+if (backToTop) {
+  window.addEventListener('scroll', () => {
+    backToTop.classList.toggle('is-visible', window.scrollY > 400);
+  }, { passive: true });
+  backToTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
+
+// ========================================
+// FORMULAIRE DE CONTACT
+// Renseignez FORMSPREE_ID (ex: 'xqkrgeyz') après création
+// d'un formulaire gratuit sur https://formspree.io
+// Tant que vide, l'envoi passe par mailto.
+// ========================================
+const FORMSPREE_ID = '';
 const contactForm = document.getElementById('contactForm');
 if (contactForm) {
-  contactForm.addEventListener('submit', (e) => {
+  contactForm.addEventListener('submit', async (e) => {
     e.preventDefault();
     const name = document.getElementById('contactName').value.trim();
     const email = document.getElementById('contactEmail').value.trim();
     const subject = document.getElementById('contactSubject').value.trim() || 'Contact depuis le portfolio';
     const message = document.getElementById('contactMessage').value.trim();
-    const body = `Nom : ${name}\nEmail : ${email}\n\n${message}`;
-    window.location.href = `mailto:yahelachhab128@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    if (FORMSPREE_ID) {
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Envoi en cours…';
+      try {
+        const res = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({ name, email, _subject: subject, message })
+        });
+        if (res.ok) {
+          contactForm.reset();
+          submitBtn.textContent = 'Message envoyé ✓';
+          setTimeout(() => {
+            submitBtn.textContent = 'Envoyer le message';
+            submitBtn.disabled = false;
+          }, 4000);
+        } else {
+          throw new Error('Erreur serveur');
+        }
+      } catch (err) {
+        submitBtn.textContent = "Erreur — réessayez";
+        submitBtn.disabled = false;
+      }
+    } else {
+      const body = `Nom : ${name}\nEmail : ${email}\n\n${message}`;
+      window.location.href = `mailto:yahelachhab128@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
   });
 }
 
