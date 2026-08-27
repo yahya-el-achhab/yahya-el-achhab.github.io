@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path fill="#314CB0" d="M16 16h96v96H16z"/>
+  <path fill="#fff" d="M32 32v64l32-32zm32 0l32 32-32 32z"/>
+  <circle fill="#fff" cx="64" cy="64" r="8"/>
+  <path fill="none" stroke="#fff" stroke-width="3" d="M40 96l24-24M88 96L64 72"/>
+</svg>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compétences - Yahya El Achhab</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body class="page">
+  <div class="grid"></div>
+  <div class="noise"></div>
+
+  <header>
+    <nav class="nav">
+      <a href="index.html" class="brand">Yahya El Achhab</a>
+      <div class="nav-links">
+        <a href="index.html#presentation" class="nav-link">À propos</a>
+        <a href="competences.html" class="nav-link is-active">Compétences</a>
+        <a href="projets.html" class="nav-link">Projets</a>
+        <a href="index.html#experience" class="nav-link">Expérience</a>
+        <a href="index.html#formations" class="nav-link">Formations</a>
+        <a href="index.html#contact" class="nav-link">Contact</a>
+      </div>
+      <div class="nav-icons">
+        <button id="themeToggle" class="theme-toggle" aria-label="Changer le thème">
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <a href="https://www.linkedin.com/in/yahya-el-achhab-0325b3302" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+        <a href="mailto:yahelachhab128@gmail.com" aria-label="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16v16H4z"/>
+            <path d="m22 6-10 7L2 6"/>
+          </svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="competences">
+      <div class="section-title center">Mes compétences</div>
+      <div class="section-underline"></div>
+      <p class="skills-intro">Cliquez sur un niveau pour voir le projet associé</p>
+      
+      <div class="competences-grid">
+        <!-- Colonne CONCEVOIR -->
+        <div class="competence-column">
+          <div class="competence-header concevoir-header clickable-header" data-competence="concevoir">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            Concevoir
+          </div>
+          <div class="competence-level concevoir-level" data-skill="concevoir" data-niveau="1">
+            <span class="level-title"><span class="level-badge">N1</span> Niveau 1</span>
+            <p>Mener une conception partielle intégrant une démarche projet</p>
+            <div class="level-eval-bar concevoir-bar">
+              <div class="eval-bar-fill concevoir-fill" style="width: 100%;"></div>
+              <span class="eval-percent">100%</span>
+            </div>
+          </div>
+          <div class="competence-level concevoir-level" data-skill="concevoir" data-niveau="2">
+            <span class="level-title"><span class="level-badge">N2</span> Niveau 2</span>
+            <p>Concevoir un système en fiabilisant les solutions proposées</p>
+            <div class="level-eval-bar concevoir-bar">
+              <div class="eval-bar-fill concevoir-fill" style="width: 80%;"></div>
+              <span class="eval-percent">80%</span>
+            </div>
+          </div>
+          <div class="competence-level concevoir-level" data-skill="concevoir" data-niveau="3">
+            <span class="level-title"><span class="level-badge">N3</span> Niveau 3</span>
+            <p>Concevoir un système en adoptant une approche sélective dans ses choix technologiques</p>
+            <div class="level-eval-bar concevoir-bar">
+              <div class="eval-bar-fill concevoir-fill" style="width: 75%;"></div>
+              <span class="eval-percent">75%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Colonne VÉRIFIER -->
+        <div class="competence-column">
+          <div class="competence-header verifier-header clickable-header" data-competence="verifier">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            Vérifier
+          </div>
+          <div class="competence-level verifier-level" data-skill="verifier" data-niveau="1">
+            <span class="level-title"><span class="level-badge">N1</span> Niveau 1</span>
+            <p>Effectuer les tests et mesures nécessaires à une vérification d'un système</p>
+            <div class="level-eval-bar verifier-bar">
+              <div class="eval-bar-fill verifier-fill" style="width: 100%;"></div>
+              <span class="eval-percent">100%</span>
+            </div>
+          </div>
+          <div class="competence-level verifier-level" data-skill="verifier" data-niveau="2">
+            <span class="level-title"><span class="level-badge">N2</span> Niveau 2</span>
+            <p>Mettre en place un protocole de tests pour valider le fonctionnement d'un système</p>
+            <div class="level-eval-bar verifier-bar">
+              <div class="eval-bar-fill verifier-fill" style="width: 80%;"></div>
+              <span class="eval-percent">80%</span>
+            </div>
+          </div>
+          <div class="competence-level verifier-level" data-skill="verifier" data-niveau="3">
+            <span class="level-title"><span class="level-badge">N3</span> Niveau 3</span>
+            <p>Élaborer une procédure intégrant une démarche qualité pour valider le fonctionnement d'un système</p>
+            <div class="level-eval-bar verifier-bar">
+              <div class="eval-bar-fill verifier-fill" style="width: 75%;"></div>
+              <span class="eval-percent">75%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Colonne MAINTENIR -->
+        <div class="competence-column">
+          <div class="competence-header maintenir-header clickable-header" data-competence="maintenir">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            Maintenir
+          </div>
+          <div class="competence-level maintenir-level" data-skill="maintenir" data-niveau="1">
+            <span class="level-title"><span class="level-badge">N1</span> Niveau 1</span>
+            <p>Intervenir sur un système pour effectuer une opération de maintenance</p>
+            <div class="level-eval-bar maintenir-bar">
+              <div class="eval-bar-fill maintenir-fill" style="width: 100%;"></div>
+              <span class="eval-percent">100%</span>
+            </div>
+          </div>
+          <div class="competence-level maintenir-level" data-skill="maintenir" data-niveau="2">
+            <span class="level-title"><span class="level-badge">N2</span> Niveau 2</span>
+            <p>Mettre en place une stratégie de maintenance pour garantir un fonctionnement optimal</p>
+            <div class="level-eval-bar maintenir-bar">
+              <div class="eval-bar-fill maintenir-fill" style="width: 80%;"></div>
+              <span class="eval-percent">80%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Colonne INTÉGRER -->
+        <div class="competence-column">
+          <div class="competence-header integrer-header clickable-header" data-competence="integrer">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            Intégrer
+          </div>
+          <div class="competence-level integrer-level" data-skill="integrer" data-niveau="1">
+            <span class="level-title"><span class="level-badge">N1</span> Niveau 1</span>
+            <p>Procéder à une installation ou à une mise en service en suivant un protocole</p>
+            <div class="level-eval-bar integrer-bar">
+              <div class="eval-bar-fill integrer-fill" style="width: 100%;"></div>
+              <span class="eval-percent">100%</span>
+            </div>
+          </div>
+          <div class="competence-level integrer-level" data-skill="integrer" data-niveau="2">
+            <span class="level-title"><span class="level-badge">N2</span> Niveau 2</span>
+            <p>Interagir avec les différents acteurs, depuis l'élaboration du protocole jusqu'à l'installation, dans une visée de démarche qualité</p>
+            <div class="level-eval-bar integrer-bar">
+              <div class="eval-bar-fill integrer-fill" style="width: 80%;"></div>
+              <span class="eval-percent">80%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal pour projet associé -->
+      <div class="skill-modal" id="skillModal">
+        <div class="skill-modal-content">
+          <button class="skill-modal-back" onclick="closeSkillModal()">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 12H5M12 19l-7-7 7-7"/>
+            </svg>
+            Retour
+          </button>
+          <div class="skill-modal-body" id="skillModalBody">
+            <!-- Contenu dynamique -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal pour détails de projet -->
+      <div class="project-modal" id="projectModal">
+        <div class="modal-content">
+          <button class="modal-back" onclick="closeProjectModal()">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 12H5M12 19l-7-7 7-7"/>
+            </svg>
+            Retour
+          </button>
+          <a href="projets.html" class="modal-view-all">
+            <span>Voir tous mes projets</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <div class="modal-header" id="modalHeader">
+            <h2 id="modalTitle">Titre du projet</h2>
+            <div class="modal-date" id="modalDate">2025</div>
+          </div>
+          <div class="modal-body" id="modalBody">
+            <!-- Contenu dynamique -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">YE</div>
+        <h4>El Achhab Yahya</h4>
+        <p>Technicien junior &amp; Futur ingénieur dans le numérique</p>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <a href="mailto:yahelachhab128@gmail.com">yahelachhab128@gmail.com</a>
+        <span>Toulon, France</span>
+      </div>
+      <div class="footer-col">
+        <h5>Navigation</h5>
+        <a href="index.html">Accueil</a>
+        <a href="index.html#formations">Formation</a>
+        <a href="competences.html">Compétences</a>
+        <a href="index.html#experience">Expériences</a>
+        <a href="projets.html">Projets</a>
+        <a href="index.html#presentation">Centre d'intérêt</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 El Achhab Yahya — Portfolio.</div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

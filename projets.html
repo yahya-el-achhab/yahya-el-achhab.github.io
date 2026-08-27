@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projets - Yahya El Achhab</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body class="page">
+  <div class="grid"></div>
+  <div class="noise"></div>
+
+  <header>
+    <nav class="nav">
+      <a href="index.html" class="brand">Yahya El Achhab</a>
+      <div class="nav-links">
+        <a href="index.html#presentation" class="nav-link">À propos</a>
+        <a href="competences.html" class="nav-link">Compétences</a>
+        <a href="projets.html" class="nav-link is-active">Projets</a>
+        <a href="index.html#experience" class="nav-link">Expérience</a>
+        <a href="index.html#formations" class="nav-link">Formations</a>
+        <a href="index.html#contact" class="nav-link">Contact</a>
+      </div>
+      <div class="nav-icons">
+        <button id="themeToggle" class="theme-toggle" aria-label="Changer le thème">
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <a href="https://www.linkedin.com/in/yahya-el-achhab-0325b3302" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+        <a href="mailto:yahelachhab128@gmail.com" aria-label="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16v16H4z"/>
+            <path d="m22 6-10 7L2 6"/>
+          </svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SECTION PROJETS -->
+    <section id="projets">
+      <div class="section-title center">Mes Projets</div>
+      <div class="section-underline"></div>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="tous">Tous</button>
+        <button class="filter-btn" data-filter="concevoir">Concevoir</button>
+        <button class="filter-btn" data-filter="verifier">Vérifier</button>
+        <button class="filter-btn" data-filter="maintenir">Maintenir</button>
+        <button class="filter-btn" data-filter="integrer">Intégrer</button>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card reveal" data-year="2026" data-project="projet1" data-competence="integrer">
+          <div class="project-card-img" style="background-image: url('assets/img/projets/gtb_maquette.jpg')"></div>
+          <div class="project-card-body">
+            <div class="project-top">
+              <h3 class="project-title">Maquette GTB (Gestion Technique du Bâtiment)</h3>
+            </div>
+            <div class="project-section">
+              <span class="detail-label">Intégrer Niveau 2</span>
+              <p class="project-desc">Réalisation d'une maquette de GTB pour piloter et superviser éclairage, chauffage et ventilation via une interface centralisée.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-year="2025" data-project="projet2" data-competence="verifier">
+          <div class="project-card-img" style="background-image: url('assets/img/projets/adsb_tkinter.png')"></div>
+          <div class="project-card-body">
+            <div class="project-top">
+              <h3 class="project-title">Interception et décodage de trames ADS-B</h3>
+            </div>
+            <div class="project-section">
+              <span class="detail-label">Vérifier Niveau 3</span>
+              <p class="project-desc">Réception de signaux d'avions en vol, décodage des trames ADS-B et vérification de l'intégrité des données reçues.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-year="2025" data-project="projet3" data-competence="concevoir">
+          <div class="project-card-img" style="background-image: url('assets/img/projets/variateur_pcb3d.png')"></div>
+          <div class="project-card-body">
+            <div class="project-top">
+              <h3 class="project-title">Variateur de vitesse connecté pour moteur CC</h3>
+            </div>
+            <div class="project-section">
+              <span class="detail-label">Concevoir Niveau 3</span>
+              <p class="project-desc">Conception d'un variateur de vitesse connecté pour moteur à courant continu avec pilotage et supervision à distance.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-year="2025" data-project="projet4" data-competence="integrer maintenir verifier">
+          <div class="project-card-img" style="background-image: url('assets/img/projets/gradator_cablage.png')"></div>
+          <div class="project-card-body">
+            <div class="project-top">
+              <h3 class="project-title">Mise en service du Smart Gradator</h3>
+            </div>
+            <div class="project-section">
+              <span class="detail-label">Intégrer Niveau 1 / Maintenir Niveau 2</span>
+              <p class="project-desc">Mise en service, paramétrage et tests d'un gradateur intelligent pour la gestion de puissance électrique.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-year="2024" data-project="projet5" data-competence="concevoir">
+          <div class="project-card-img" style="background-image: url('assets/img/projets/robot_chassis.png')"></div>
+          <div class="project-card-body">
+            <div class="project-top">
+              <h3 class="project-title">Robot autonome détecteur d'obstacles</h3>
+            </div>
+            <div class="project-section">
+              <span class="detail-label">Concevoir Niveau 2</span>
+              <p class="project-desc">Conception et programmation d'un robot mobile capable de détecter et contourner les obstacles de manière autonome.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-year="2023" data-project="projet6" data-competence="verifier maintenir integrer">
+          <div class="project-card-img" style="background-image: url('assets/img/projets/domotique_maquette.png')"></div>
+          <div class="project-card-body">
+            <div class="project-top">
+              <h3 class="project-title">Maquette domotique — Automate Unistream / UniLogic</h3>
+            </div>
+            <div class="project-section">
+              <span class="detail-label">Vérifier Niveau 1 / Maintenir Niveau 1 / Intégrer Niveau 1</span>
+              <p class="project-desc">Mise en service d'une maquette domotique pilotée par automate Unistream, programmation sous UniLogic et tests fonctionnels.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-year="2023" data-project="projet7" data-competence="concevoir">
+          <div class="project-card-img" style="background-image: url('assets/img/projets/smartlight_carte.png')"></div>
+          <div class="project-card-body">
+            <div class="project-top">
+              <h3 class="project-title">SmartLight</h3>
+            </div>
+            <div class="project-section">
+              <span class="detail-label">Concevoir Niveau 1</span>
+              <p class="project-desc">Conception d'un système d'éclairage intelligent avec détection de présence et gestion automatique de la luminosité.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Modal pour détails de projet -->
+      <div class="project-modal" id="projectModal">
+        <div class="modal-content">
+          <button class="modal-back" onclick="closeProjectModal()">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 12H5M12 19l-7-7 7-7"/>
+            </svg>
+            Retour
+          </button>
+          <div class="modal-header" id="modalHeader">
+            <h2 id="modalTitle">Titre du projet</h2>
+            <div class="modal-date" id="modalDate">2025</div>
+          </div>
+          <div class="modal-body" id="modalBody">
+            <!-- Contenu dynamique -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">YE</div>
+        <h4>El Achhab Yahya</h4>
+        <p>Technicien junior &amp; Futur ingénieur dans le numérique</p>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <a href="mailto:yahelachhab128@gmail.com">yahelachhab128@gmail.com</a>
+        <span>Toulon, France</span>
+      </div>
+      <div class="footer-col">
+        <h5>Navigation</h5>
+        <a href="index.html">Accueil</a>
+        <a href="index.html#formations">Formation</a>
+        <a href="competences.html">Compétences</a>
+        <a href="index.html#experience">Expériences</a>
+        <a href="projets.html">Projets</a>
+        <a href="index.html#presentation">Centre d'intérêt</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 El Achhab Yahya — Portfolio.</div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Logo Arduino -->
+  <rect fill="#00979D" width="128" height="128" rx="20"/>
+  <g fill="none" stroke="#fff" stroke-width="5">
+    <path d="M32 64c0-11 9-20 20-20 8 0 15 5 18 12l8-12c3 7 10 12 18 12 11 0 20-9 20-20"/>
+    <path d="M32 64c0 11 9 20 20 20 8 0 15-5 18-12l8 12c3-7 10-12 18-12 11 0 20 9 20 20"/>
+  </g>
+  <g fill="#fff">
+    <rect x="24" y="61" width="16" height="6" rx="2"/>
+    <rect x="88" y="61" width="16" height="6" rx="2"/>
+    <rect x="93" y="54" width="6" height="20" rx="2"/>
+  </g>
+</svg>
