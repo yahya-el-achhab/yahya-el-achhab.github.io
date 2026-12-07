@@ -160,7 +160,8 @@ if (filterButtons.length && projectCards.length) {
     // Filtrer les projets par compétence
     projectCards.forEach((card) => {
       const competences = card.dataset.competence || '';
-      const show = competences.includes(competenceFilter);
+      const categorie = card.dataset.categorie || '';
+      const show = competences.includes(competenceFilter) || categorie === competenceFilter;
       card.style.display = show ? 'flex' : 'none';
     });
   }
@@ -173,7 +174,8 @@ if (filterButtons.length && projectCards.length) {
       const target = button.dataset.filter;
       projectCards.forEach((card) => {
         const competences = card.dataset.competence || '';
-        const show = target === 'tous' || competences.includes(target);
+        const categorie = card.dataset.categorie || '';
+        const show = target === 'tous' || categorie === target || competences.includes(target);
         card.style.display = show ? 'flex' : 'none';
       });
     });
@@ -321,6 +323,26 @@ const projectsData = {
     ressenti: "Mon tout premier projet en GEII, celui qui m'a appris la démarche complète : partir d'un besoin, imaginer une solution, la câbler, la programmer et la tester. Une base essentielle sur laquelle je m'appuie encore aujourd'hui.",
     autoEvaluation: 86,
     competence: "Concevoir Niveau 1"
+  },
+  projet8: {
+    title: "Automatisation des tickets Océane — Orange Wholesale France",
+    date: "Projet professionnel — Alternance (2025 – 2026)",
+    image: "assets/img/projets/oceane_automatisation.svg",
+    description: "Chez Orange Wholesale France, la création, le suivi et la clôture des tickets Océane (l'outil qui permet de solliciter les techniciens) se faisaient entièrement à la main par les gestionnaires de commande FTTH : mêmes informations ressaisies pour chaque ticket, plusieurs outils à croiser pour trouver la bonne équipe technique, retours recopiés un par un dans les outils de pilotage. Le projet vise à confier ces tâches répétitives à un robot, pour que l'équipe puisse se concentrer sur les dossiers complexes et informer plus vite les opérateurs clients.",
+    objectifs: "Analyser en détail le processus manuel pour repérer les étapes automatisables et les plus exposées aux erreurs humaines, rédiger le pas-à-pas complet du processus Océane qui sert de base au développement du robot, participer à la définition de son architecture et présenter l'avancement du projet chaque semaine en réunion.",
+    technologies: ["Vador", "Grafic", "Océane", "Backpack", "Analyse de processus", "Cahier des charges"],
+    resultat: "Pas-à-pas complet du processus rédigé et architecture du robot définie en trois niveaux : détection automatique des événements dans Vador, traitement automatique (création du ticket, identification de l'équipe technique, report des retours, clôture) et interface manuelle conservée pour les cas complexes. Ce travail pose les bases du développement et du déploiement du robot.",
+    ressenti: "C'est la contribution dont je suis le plus fier sur mes deux années chez Orange. En tant qu'alternant, j'ai pu apporter quelque chose de concret et de durable à l'équipe. Présenter l'avancement chaque semaine m'a aussi appris à expliquer clairement mon travail."
+  },
+  projet9: {
+    title: "Autoformation en cybersécurité — TryHackMe",
+    date: "Projet personnel — En cours depuis décembre 2026",
+    image: "assets/img/projets/autoformation_cyber.svg",
+    description: "En parallèle, je me forme à la cybersécurité sur la plateforme TryHackMe, en commençant par le parcours Pre Security. Je documente ma progression régulièrement dans un dépôt GitHub public.",
+    objectifs: "Acquérir les bases : fonctionnement d'un ordinateur et des systèmes d'exploitation, ligne de commande Linux, Windows, modèle client-serveur, virtualisation et cloud. Découvrir ensuite les différents domaines de la cybersécurité, côté attaque comme côté défense, avant de choisir une spécialité.",
+    technologies: ["TryHackMe", "Linux", "Windows", "Réseaux", "Virtualisation", "Cloud"],
+    resultat: "Parcours en cours. Ma progression est mise à jour régulièrement sur GitHub.",
+    lien: { url: "https://github.com/yahya-el-achhab/tryhackme-journey", label: "Voir ma progression sur GitHub" }
   }
 };
 
@@ -381,11 +403,11 @@ function openProjectModal(projectId) {
       <h3>Résultats obtenus</h3>
       <p>${project.resultat}</p>
     </div>
-    <div class="modal-section">
+    ${project.ressenti ? `<div class="modal-section">
       <h3>Ressenti personnel</h3>
       <p>${project.ressenti}</p>
-    </div>
-    <div class="modal-evaluation">
+    </div>` : ''}
+    ${project.autoEvaluation ? `<div class="modal-evaluation">
       <h4>Auto-évaluation</h4>
       <div class="eval-container">
         <div class="eval-bars">
@@ -431,9 +453,10 @@ function openProjectModal(projectId) {
           </div>
         </div>
       </div>
-    </div>
+    </div>` : ''}
     <div class="modal-actions">
-      <button class="modal-action-btn btn-proof" onclick="showProof('${projectId}')">
+      ${project.lien ? `<a class="modal-action-btn btn-proof" href="${project.lien.url}" target="_blank" rel="noopener">${project.lien.label}</a>` : ''}
+      ${proofsData[projectId] ? `<button class="modal-action-btn btn-proof" onclick="showProof('${projectId}')">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
           <polyline points="14 2 14 8 20 8"/>
@@ -442,7 +465,7 @@ function openProjectModal(projectId) {
           <polyline points="10 9 9 9 8 9"/>
         </svg>
         Voir les traces &amp; preuves
-      </button>
+      </button>` : ''}
     </div>
   `;
   
